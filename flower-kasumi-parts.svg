@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 603" width="424" height="603">
+  <title>花と霞の装飾パーツ</title>
+  <desc>添付イメージを参考にした、背景と文字を含まない透明SVGパーツ集</desc>
+  <defs>
+    <g id="petal-cream">
+      <ellipse cx="0" cy="-31" rx="22" ry="34" fill="#f7edcc"/>
+    </g>
+    <g id="petal-teal">
+      <ellipse cx="0" cy="-31" rx="17" ry="31" fill="#164554"/>
+    </g>
+    <g id="petal-small">
+      <ellipse cx="0" cy="-11" rx="7" ry="12" fill="#ead5b7"/>
+    </g>
+    <g id="radial-cream" fill="none" stroke="#b65e5b" stroke-width="0.8">
+      <path d="M0 0L0-39M0 0L12-37M0 0L23-31M0 0L32-23M0 0L37-12M0 0L39 0M0 0L37 12M0 0L32 23M0 0L23 31M0 0L12 37M0 0L0 39M0 0L-12 37M0 0L-23 31M0 0L-32 23M0 0L-37 12M0 0L-39 0M0 0L-37-12M0 0L-32-23M0 0L-23-31M0 0L-12-37"/>
+    </g>
+    <g id="dots-cream" fill="#b65e5b">
+      <circle cx="0" cy="-39" r="1.5"/><circle cx="12" cy="-37" r="1.5"/><circle cx="23" cy="-31" r="1.5"/><circle cx="32" cy="-23" r="1.5"/><circle cx="37" cy="-12" r="1.5"/><circle cx="39" cy="0" r="1.5"/><circle cx="37" cy="12" r="1.5"/><circle cx="32" cy="23" r="1.5"/><circle cx="23" cy="31" r="1.5"/><circle cx="12" cy="37" r="1.5"/><circle cx="0" cy="39" r="1.5"/><circle cx="-12" cy="37" r="1.5"/><circle cx="-23" cy="31" r="1.5"/><circle cx="-32" cy="23" r="1.5"/><circle cx="-37" cy="12" r="1.5"/><circle cx="-39" cy="0" r="1.5"/><circle cx="-37" cy="-12" r="1.5"/><circle cx="-32" cy="-23" r="1.5"/><circle cx="-23" cy="-31" r="1.5"/><circle cx="-12" cy="-37" r="1.5"/>
+    </g>
+    <g id="chrysanthemum-center">
+      <circle r="8" fill="#6c8174"/>
+      <circle r="6" fill="#7f9380" opacity=".65"/>
+      <g fill="#7f9380" opacity=".8">
+        <circle cx="0" cy="-15" r="1"/><circle cx="7.5" cy="-13" r="1"/><circle cx="13" cy="-7.5" r="1"/><circle cx="15" cy="0" r="1"/><circle cx="13" cy="7.5" r="1"/><circle cx="7.5" cy="13" r="1"/><circle cx="0" cy="15" r="1"/><circle cx="-7.5" cy="13" r="1"/><circle cx="-13" cy="7.5" r="1"/><circle cx="-15" cy="0" r="1"/><circle cx="-13" cy="-7.5" r="1"/><circle cx="-7.5" cy="-13" r="1"/>
+      </g>
+    </g>
+    <g id="mist-band" fill="none" stroke="#f5ead0" stroke-width="2" stroke-linecap="round">
+      <path d="M0 10C36-10 72-10 108 10S180 30 216 10S288-10 324 10S396 30 432 10"/>
+      <path d="M0 20C36 0 72 0 108 20S180 40 216 20S288 0 324 20S396 40 432 20" opacity=".8"/>
+      <path d="M0 30C36 10 72 10 108 30S180 50 216 30S288 10 324 30S396 50 432 30" opacity=".55"/>
+    </g>
+    <g id="seigaiha" fill="none" stroke="#bd6b67" stroke-width="1.4" opacity=".72">
+      <path d="M-20 36Q18 0 56 36Q94 0 132 36Q170 0 208 36Q246 0 284 36Q322 0 360 36Q398 0 436 36"/>
+      <path d="M-20 44Q18 8 56 44Q94 8 132 44Q170 8 208 44Q246 8 284 44Q322 8 360 44Q398 8 436 44"/>
+      <path d="M-20 52Q18 16 56 52Q94 16 132 52Q170 16 208 52Q246 16 284 52Q322 16 360 52Q398 16 436 52"/>
+      <path d="M-20 60Q18 24 56 60Q94 24 132 60Q170 24 208 60Q246 24 284 60Q322 24 360 60Q398 24 436 60"/>
+      <path d="M-20 68Q18 32 56 68Q94 32 132 68Q170 32 208 68Q246 32 284 68Q322 32 360 68Q398 32 436 68"/>
+    </g>
+  </defs>
+
+  <!-- 大輪の梅 -->
+  <g id="flower-large-plum" transform="translate(132 115)">
+    <use href="#petal-cream"/>
+    <use href="#petal-cream" transform="rotate(72)"/>
+    <use href="#petal-cream" transform="rotate(144)"/>
+    <use href="#petal-cream" transform="rotate(216)"/>
+    <use href="#petal-cream" transform="rotate(288)"/>
+    <circle r="9" fill="#b65e5b"/>
+    <use href="#radial-cream"/>
+    <use href="#dots-cream"/>
+  </g>
+
+  <!-- 濃紺の菊 -->
+  <g id="flower-dark-chrysanthemum" transform="translate(347 63)">
+    <use href="#petal-teal"/>
+    <use href="#petal-teal" transform="rotate(45)"/>
+    <use href="#petal-teal" transform="rotate(90)"/>
+    <use href="#petal-teal" transform="rotate(135)"/>
+    <use href="#petal-teal" transform="rotate(180)"/>
+    <use href="#petal-teal" transform="rotate(225)"/>
+    <use href="#petal-teal" transform="rotate(270)"/>
+    <use href="#petal-teal" transform="rotate(315)"/>
+    <circle r="20" fill="none" stroke="#6f8581" stroke-width=".8" stroke-dasharray="1 3"/>
+    <use href="#chrysanthemum-center"/>
+  </g>
+
+  <!-- 小花・花束 -->
+  <g id="flower-small-five-petal" transform="translate(29 135)" fill="#fff1d5">
+    <use href="#petal-small" transform="rotate(0)"/>
+    <use href="#petal-small" transform="rotate(72)"/>
+    <use href="#petal-small" transform="rotate(144)"/>
+    <use href="#petal-small" transform="rotate(216)"/>
+    <use href="#petal-small" transform="rotate(288)"/>
+    <circle r="3" fill="#fff1d5"/>
+  </g>
+  <g id="flower-small-cluster" transform="translate(318 125)">
+    <use href="#petal-small"/><use href="#petal-small" transform="rotate(72)"/><use href="#petal-small" transform="rotate(144)"/><use href="#petal-small" transform="rotate(216)"/><use href="#petal-small" transform="rotate(288)"/>
+    <circle r="3" fill="#ead5b7"/>
+  </g>
+  <g id="flower-pink-cluster" transform="translate(101 264)">
+    <use href="#petal-small" fill="#d9958b"/><use href="#petal-small" transform="rotate(72)" fill="#d9958b"/><use href="#petal-small" transform="rotate(144)" fill="#d9958b"/><use href="#petal-small" transform="rotate(216)" fill="#d9958b"/><use href="#petal-small" transform="rotate(288)" fill="#d9958b"/>
+    <circle r="3" fill="#fff1d5"/>
+  </g>
+
+  <!-- 下部の霞・青海波風パーツ -->
+  <g id="kasumi-upper" transform="translate(-8 20)"><use href="#mist-band"/></g>
+  <g id="kasumi-lower" transform="translate(-6 430)"><use href="#seigaiha"/></g>
+  <g id="kasumi-lower-soft" transform="translate(0 472) scale(1 .7)" opacity=".55"><use href="#seigaiha"/></g>
+</svg>
